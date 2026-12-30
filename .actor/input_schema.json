@@ -1,0 +1,12 @@
+{
+  "title": "Source & Quote Checker",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "articleUrls": { "title": "Articles to check", "type": "array", "description": "Web pages whose links and quotes you want checked.", "editor": "stringList", "prefill": ["https://en.wikipedia.org/wiki/Escrow"], "items": { "type": "string" } },
+    "text": { "title": "Or paste text", "type": "string", "description": "An article or AI answer that is not online yet. Plain text, Markdown or HTML.", "editor": "textarea" },
+    "sources": { "title": "Or list sources yourself", "type": "array", "description": "Objects with a url and an optional quote, e.g. [{\"url\": \"https://example.com/\", \"quote\": \"This domain is for use in\"}]", "editor": "json", "items": { "type": "object" } },
+    "checkQuotes": { "title": "Check quotes", "type": "boolean", "description": "Also check that quoted words are on a page linked in the same paragraph.", "default": true },
+    "maxResults": { "title": "Most results", "type": "integer", "description": "Stops after this many links and quotes. Unclear results are free.", "default": 100, "minimum": 1, "maximum": 5000 }
+  }
+}
