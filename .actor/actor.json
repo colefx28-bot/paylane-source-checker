@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "source-and-quote-checker",
+  "title": "Source & Quote Checker: Dead Links and Fake Quotes",
+  "description": "Checks every link and quote in an article. Finds dead links, made-up sources and quotes that are not on the page they cite. Reads web pages and PDFs.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md",
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 1024
+}

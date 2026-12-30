@@ -1,0 +1,15 @@
+{
+  "name": "source-and-quote-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "apify": "4.0.0",
+    "cheerio": "1.2.0",
+    "unpdf": "1.9.1"
+  }
+}

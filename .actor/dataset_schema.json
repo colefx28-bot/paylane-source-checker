@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": { "fields": ["status", "kind", "quote", "sourceUrl", "reason", "httpStatus", "article"] },
+      "display": { "component": "table", "properties": { "status": { "label": "Status" }, "kind": { "label": "Type" }, "quote": { "label": "Quote" }, "sourceUrl": { "label": "Source", "format": "link" }, "reason": { "label": "Why" }, "httpStatus": { "label": "HTTP" }, "article": { "label": "Found in" } } }
+    }
+  }
+}
